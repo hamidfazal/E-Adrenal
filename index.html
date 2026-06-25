@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adrenal Disorders · Dr. Hamid Fazal's Clinical Endocrinology &amp; Metabolic Medicine Series</title>
+    <style>
+        /* ── reset & base ── */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #0a2f5e;
+            --primary-light: #1a4b7a;
+            --primary-dark: #061e3b;
+            --accent: #2b7fc4;
+            --accent-light: #e8f1fa;
+            --bg-body: #f6f9fe;
+            --bg-white: #ffffff;
+            --text-dark: #1a2a3a;
+            --text-muted: #3d5a73;
+            --text-light: #6b7f94;
+            --border-light: #dce6f0;
+            --shadow-sm: 0 4px 12px rgba(10, 47, 94, 0.07);
+            --shadow-md: 0 8px 30px rgba(10, 47, 94, 0.10);
+            --shadow-lg: 0 16px 48px rgba(10, 47, 94, 0.13);
+            --radius: 16px;
+            --radius-sm: 8px;
+            --transition: 0.25s ease;
+            --font-sans: 'Segoe UI', Roboto, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-serif: 'Georgia', 'Times New Roman', serif;
+            --max-width: 1100px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background: var(--bg-body);
+            color: var(--text-dark);
+            line-height: 1.7;
+            padding: 0 1.5rem 3rem;
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+        }
+
+        /* ── typography ── */
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-weight: 600;
+            line-height: 1.3;
+            color: var(--primary-dark);
+            letter-spacing: -0.01em;
+        }
+
+        h1 {
+            font-size: 2.6rem;
+            letter-spacing: -0.02em;
+        }
+        h2 {
+            font-size: 2rem;
+            margin: 2.2rem 0 0.8rem;
+            border-bottom: 3px solid var(--accent-light);
+            padding-bottom: 0.4rem;
+        }
+        h3 {
+            font-size: 1.5rem;
+            margin: 1.8rem 0 0.6rem;
+        }
+        h4 {
+            font-size: 1.2rem;
+            margin: 1.2rem 0 0.4rem;
+        }
+        p {
+            margin-bottom: 1rem;
+        }
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .text-muted {
+            color: var(--text-light);
+        }
+        .text-small {
+            font-size: 0.9rem;
+        }
+
+        /* ── hero ── */
+        .hero {
+            background: linear-gradient(145deg, var(--primary-dark) 0%, var(--primary) 70%, var(--primary-light) 100%);
+            color: #fff;
+            padding: 3rem 2rem 2.5rem;
+            border-radius: var(--radius);
+            margin: 1.5rem 0 2.5rem;
+            box-shadow: var(--shadow-lg);
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: -30%;
+            right: -10%;
+            width: 50%;
+            height: 180%;
+            background: radial-gradient(circle at 70% 30%, rgba(43, 127, 196, 0.15), transparent 70%);
+            pointer-events: none;
+        }
+        .hero .series-tag {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            opacity: 0.8;
+            margin-bottom: 0.5rem;
+            font-weight: 400;
+        }
+        .hero h1 {
+            color: #fff;
+            font-size: 2.8rem;
+            margin: 0.2rem 0 0.3rem;
+            line-height: 1.2;
+        }
+        .hero .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            font-weight: 300;
+            max-width: 700px;
+            margin-top: 0.3rem;
+        }
+        .hero .topic-title {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(4px);
+            padding: 0.4rem 1.2rem;
+            border-radius: 40px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            letter-spacing: 0.02em;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            margin-top: 0.8rem;
+        }
+        .hero .topic-title span {
+            opacity: 0.7;
+            font-weight: 300;
+        }
+
+        /* ── cards ── */
+        .card {
+            background: var(--bg-white);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-sm);
+            padding: 1.8rem 2rem;
+            margin-bottom: 2rem;
+            transition: box-shadow var(--transition), transform var(--transition);
+            border: 1px solid var(--border-light);
+        }
+        .card:hover {
+            box-shadow: var(--shadow-md);
+        }
+        .card-soft {
+            background: var(--accent-light);
+            border-color: #c5d9ed;
+        }
+        .card-highlight {
+            border-left: 5px solid var(--accent);
+            background: #f2f8ff;
+        }
+        .card-warning {
+            border-left: 5px solid #d97706;
+            background: #fffbeb;
+        }
+        .card-emergency {
+            border-left: 5px solid #b91c1c;
+            background: #fef2f2;
+        }
+        .card-pearl {
+            border-left: 5px solid #0b7e5e;
+            background: #ecfdf5;
+        }
+        .card-pitfall {
+            border-left: 5px solid #b45309;
+            background: #fffbeb;
+        }
+
+        /* ── author profile ── */
+        .author-card {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: flex-start;
+            padding: 2rem 2rem 1.8rem;
+        }
+        .author-card .avatar {
+            flex-shrink: 0;
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--accent-light);
+            box-shadow: var(--shadow-sm);
+            background: var(--bg-body);
+        }
+        .author-card .info {
+            flex: 1;
+            min-width: 220px;
+        }
+        .author-card .info .name {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+            margin-bottom: 0.1rem;
+        }
+        .author-card .info .creds {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            margin-bottom: 0.5rem;
+        }
+        .author-card .info .bio {
+            font-size: 0.98rem;
+            color: var(--text-dark);
+            margin-bottom: 0.6rem;
+        }
+        .author-card .info .quote {
+            font-style: italic;
+            color: var(--primary-light);
+            font-size: 1rem;
+            border-left: 3px solid var(--accent);
+            padding-left: 1rem;
+            margin: 0.6rem 0 0.8rem;
+        }
+        .badge-group {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.45rem 0.6rem;
+            margin: 0.5rem 0 0.2rem;
+        }
+        .badge {
+            background: var(--accent-light);
+            color: var(--primary-dark);
+            font-size: 0.7rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            padding: 0.2rem 0.8rem;
+            border-radius: 40px;
+            border: 1px solid #c5d9ed;
+            display: inline-block;
+        }
+        .badge-dark {
+            background: var(--primary);
+            color: #fff;
+            border-color: var(--primary);
+        }
+
+        /* ── tables ── */
+        .table-wrap {
+            overflow-x: auto;
+            margin: 1.2rem 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+            background: #fff;
+            border-radius: var(--radius-sm);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+        }
+        th {
+            background: var(--primary);
+            color: #fff;
+            font-weight: 600;
+            padding: 0.8rem 1rem;
+            text-align: left;
+        }
+        td {
+            padding: 0.7rem 1rem;
+            border-bottom: 1px solid var(--border-light);
+            vertical-align: top;
+        }
+        tr:last-child td {
+            border-bottom: none;
+        }
+        tr:nth-child(even) td {
+            background: #f9fcff;
+        }
+
+        /* ── highlight boxes ── */
+        .highlight-box {
+            background: var(--accent-light);
+            border-radius: var(--radius-sm);
+            padding: 1.2rem 1.6rem;
+            margin: 1.2rem 0;
+            border-left: 4px solid var(--accent);
+        }
+        .highlight-box strong {
+            color: var(--primary-dark);
+        }
+
+        .clinical-reasoning-box {
+            background: #f0f4fe;
+            border-radius: var(--radius-sm);
+            padding: 1.4rem 1.8rem;
+            margin: 1.5rem 0;
+            border-left: 5px solid var(--primary);
+        }
+        .clinical-reasoning-box h4 {
+            margin-top: 0;
+            color: var(--primary-dark);
+        }
+
+        /* ── algorithm / flowchart ── */
+        .algorithm-steps {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 1.5rem 0;
+            justify-content: center;
+        }
+        .algorithm-step {
+            background: var(--bg-white);
+            border-radius: var(--radius-sm);
+            padding: 1.2rem 1.4rem;
+            flex: 1 1 180px;
+            min-width: 140px;
+            text-align: center;
+            box-shadow: var(--shadow-sm);
+            border-top: 4px solid var(--accent);
+            border: 1px solid var(--border-light);
+            border-top-width: 4px;
+        }
+        .algorithm-step .step-label {
+            font-weight: 700;
+            color: var(--primary);
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+        .algorithm-step .step-title {
+            font-weight: 600;
+            margin: 0.3rem 0 0.1rem;
+        }
+        .algorithm-step .step-desc {
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+        .arrow-symbol {
+            font-size: 1.6rem;
+            color: var(--accent);
+            display: flex;
+            align-items: center;
+            font-weight: 300;
+        }
+
+        /* ── responsive ── */
+        @media (max-width: 768px) {
+            body {
+                padding: 0 1rem 2rem;
+            }
+            .hero {
+                padding: 2rem 1.2rem 1.8rem;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .hero .subtitle {
+                font-size: 1rem;
+            }
+            .card {
+                padding: 1.2rem 1.2rem;
+            }
+            .author-card {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+                padding: 1.5rem 1.2rem;
+            }
+            .author-card .info .quote {
+                text-align: left;
+            }
+            .badge-group {
+                justify-content: center;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+            h2 {
+                font-size: 1.6rem;
+            }
+            h3 {
+                font-size: 1.3rem;
+            }
+            .algorithm-steps {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .arrow-symbol {
+                transform: rotate(90deg);
+                padding: 0.2rem 0;
+            }
+            .hero .topic-title {
+                font-size: 0.8rem;
+                padding: 0.3rem 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 1.6rem;
+            }
+            .author-card .avatar {
+                width: 110px;
+                height: 110px;
+            }
+            table {
+                font-size: 0.82rem;
+            }
+            th,
+            td {
+                padding: 0.5rem 0.6rem;
+            }
+        }
+
+        /* ── utilities ── */
+        .mt-1 {
+            margin-top: 1rem;
+        }
+        .mt-2 {
+            margin-top: 2rem;
+        }
+        .mb-0 {
+            margin-bottom: 0;
+        }
+        .text-center {
+            text-align: center;
+        }
+
+        .footer {
+            margin-top: 3rem;
+            padding: 2rem 0 0.5rem;
+            border-top: 2px solid var(--border-light);
+            text-align: center;
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+        .footer strong {
+            color: var(--primary-dark);
+        }
+
+        .take-home-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0.8rem 1.5rem;
+            margin: 1rem 0;
+        }
+        .take-home-grid li {
+            list-style: none;
+            padding: 0.4rem 0 0.4rem 1.8rem;
+            position: relative;
+        }
+        .take-home-grid li::before {
+            content: "◆";
+            color: var(--accent);
+            position: absolute;
+            left: 0;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            .take-home-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .pearl-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+        .pearl-grid .pearl-item {
+            background: #f4faf9;
+            border-radius: var(--radius-sm);
+            padding: 1rem 1.2rem;
+            border-left: 4px solid #0b7e5e;
+        }
+        @media (max-width: 600px) {
+            .pearl-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .references-list {
+            columns: 2 240px;
+            column-gap: 2rem;
+            font-size: 0.9rem;
+            list-style: none;
+            padding: 0;
+        }
+        .references-list li {
+            margin-bottom: 0.5rem;
+            padding-left: 1.4rem;
+            position: relative;
+            break-inside: avoid;
+        }
+        .references-list li::before {
+            content: "•";
+            color: var(--accent);
+            position: absolute;
+            left: 0;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <!-- ═══ HERO ═══ -->
+        <header class="hero">
+            <div class="series-tag">Clinical Endocrinology &amp; Metabolic Medicine Series</div>
+            <h1>Adrenal Disorders</h1>
+            <div class="subtitle">From physiology to bedside — a consultant's guide to the adrenal gland in health and disease</div>
+            <div class="topic-title"><span>📘</span> Dr. Hamid Fazal · Endocrinology · Metabolic Medicine</div>
+        </header>
+
+        <!-- ═══ AUTHOR CARD ═══ -->
+        <div class="card author-card">
+            <img class="avatar" src="https://i.ibb.co/YFQ2M7Jp/IMG-20230818-WA0013.jpg" alt="Dr. Hamid Fazal" />
+            <div class="info">
+                <div class="name">Dr. Hamid Fazal</div>
+                <div class="creds">MBBS, MD, ECFMG Certified, PGD (Nutrition)</div>
+                <div class="bio">
+                    Dr. Hamid Fazal is a physician with interests spanning Internal Medicine, Endocrinology, Metabolic Medicine,
+                    Clinical Nutrition, Neuropsychiatry, Cognitive Aging, Dementia, Chronic Kidney Disease, Dialysis Care, and Medical
+                    Education. His educational philosophy emphasizes bedside medicine, clinical reasoning, evidence-based practice,
+                    and compassionate patient-centered care. Through this series, he aims to bridge theoretical knowledge with
+                    practical medicine, helping learners understand not only what clinicians do, but why they make decisions.
+                </div>
+                <div class="quote">"Understanding hormonal and metabolic disorders through clinical reasoning, evidence, and compassionate care."</div>
+                <div class="badge-group">
+                    <span class="badge">Internal Medicine</span>
+                    <span class="badge">Endocrinology</span>
+                    <span class="badge">Metabolic Medicine</span>
+                    <span class="badge">Diabetes Care</span>
+                    <span class="badge">Clinical Nutrition</span>
+                    <span class="badge">Clinical Reasoning</span>
+                    <span class="badge">Medical Education</span>
+                    <span class="badge">CKD &amp; Dialysis Care</span>
+                    <span class="badge">Community Mental Health</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ═══ LEARNING OBJECTIVES ═══ -->
+        <div class="card card-soft">
+            <h2 style="margin-top:0; border-bottom:none; padding-bottom:0;">Learning Objectives</h2>
+            <ul style="margin:0.5rem 0 0 1.4rem;">
+                <li>Understand adrenal physiology and the hypothalamic–pituitary–adrenal (HPA) axis in clinical context.</li>
+                <li>Recognize and differentiate primary, secondary, and tertiary adrenal insufficiency.</li>
+                <li>Diagnose and manage adrenal crises with urgency and precision.</li>
+                <li>Identify the clinical spectrum of Cushing syndrome and approach its investigation.</li>
+                <li>Evaluate adrenal incidentalomas and apply guideline-based management.</li>
+                <li>Recognize pheochromocytoma and primary aldosteronism — the great mimics.</li>
+                <li>Develop a structured, evidence-based approach to adrenal disorders in everyday practice.</li>
+            </ul>
+        </div>
+
+        <!-- ═══ 1. CLINICAL INTRODUCTION ═══ -->
+        <h2>Clinical Introduction</h2>
+        <div class="card card-highlight">
+            <p><strong>Case:</strong> A 54-year-old woman presents with progressive fatigue, unintentional weight loss, diffuse myalgias,
+            and postural dizziness over the past 4 months. She has a history of autoimmune thyroiditis. On examination, she has
+            hyperpigmentation of palmar creases, buccal mucosa, and recent surgical scars. Blood pressure is 98/62 mmHg supine,
+            falling to 82/50 mmHg on standing. Serum sodium is 128 mmol/L, potassium 5.6 mmol/L, and random cortisol is
+            85 nmol/L (reference: 140–600).</p>
+            <p style="margin-bottom:0;"><strong>What is the diagnosis?</strong> This patient has primary adrenal insufficiency (Addison disease)
+            — an autoimmune destruction of the adrenal cortex. Her presentation exemplifies the classic triad of fatigue,
+            hyperpigmentation, and hypotension with electrolyte derangements. Let us walk through the adrenal gland from
+            physiology to the bedside, so that you never miss this diagnosis.</p>
+        </div>
+
+        <!-- ═══ 2. ANATOMY & PHYSIOLOGY ═══ -->
+        <h2>Anatomy and Physiology Review</h2>
+        <div class="card">
+            <p>The adrenal glands are paired retroperitoneal organs sitting atop the kidneys. Each gland has two distinct functional
+            zones: the <strong>adrenal cortex</strong> (mesodermal origin) and the <strong>adrenal medulla</strong> (neural crest origin).</p>
+            <div style="display:flex; flex-wrap:wrap; gap:1rem; margin:1rem 0;">
+                <div style="flex:1; min-width:160px; background:#f0f6fe; padding:1rem; border-radius:var(--radius-sm);">
+                    <h4 style="margin:0 0 0.3rem; color:var(--primary);">Cortex</h4>
+                    <ul style="margin:0; padding-left:1.2rem; font-size:0.95rem;">
+                        <li><strong>Zona glomerulosa:</strong> mineralocorticoids (aldosterone)</li>
+                        <li><strong>Zona fasciculata:</strong> glucocorticoids (cortisol)</li>
+                        <li><strong>Zona reticularis:</strong> adrenal androgens (DHEA)</li>
+                    </ul>
+                </div>
+                <div style="flex:1; min-width:160px; background:#f0f6fe; padding:1rem; border-radius:var(--radius-sm);">
+                    <h4 style="margin:0 0 0.3rem; color:var(--primary);">Medulla</h4>
+                    <ul style="margin:0; padding-left:1.2rem; font-size:0.95rem;">
+                        <li>Chromaffin cells</li>
+                        <li>Catecholamines: epinephrine, norepinephrine</li>
+                        <li>Sympathetic response</li>
+                    </ul>
+                </div>
+            </div>
+            <p><strong>HPA Axis:</strong> Hypothalamic CRH → anterior pituitary ACTH → adrenal cortex → cortisol. Cortisol feeds back
+            to suppress CRH and ACTH. This negative feedback is the cornerstone of endocrine testing.</p>
+            <p><strong>Renin–Angiotensin–Aldosterone System (RAAS):</strong> Juxtaglomerular cells → renin → angiotensin II →
+            aldosterone (from zona glomerulosa). Aldosterone acts on the distal nephron to retain sodium and excrete potassium.</p>
+            <div class="highlight-box" style="margin-top:0.8rem;">
+                <strong>Clinical pearl:</strong> In primary adrenal insufficiency, loss of aldosterone leads to sodium wasting,
+                potassium retention, and hypotension. Loss of cortisol removes negative feedback, causing elevated ACTH and
+                MSH-driven hyperpigmentation.
+            </div>
+        </div>
+
+        <!-- ═══ 3. EPIDEMIOLOGY & RISK FACTORS ═══ -->
+        <h2>Epidemiology and Risk Factors</h2>
+        <div class="card">
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem 2rem;">
+                <div>
+                    <h4 style="margin:0 0 0.3rem;">Primary Adrenal Insufficiency</h4>
+                    <ul style="margin:0; padding-left:1.2rem;">
+                        <li>Prevalence: ~100–140 per million</li>
+                        <li>Autoimmune (70–80%) — often with polyglandular syndromes</li>
+                        <li>Infectious (TB, HIV, fungal) — more common in developing countries</li>
+                        <li>Adrenal haemorrhage (Waterhouse–Friderichsen, anticoagulants)</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin:0 0 0.3rem;">Cushing Syndrome</h4>
+                    <ul style="margin:0; padding-left:1.2rem;">
+                        <li>Incidence: 2–3 per million per year</li>
+                        <li>Exogenous steroids (most common)</li>
+                        <li>Pituitary adenoma (Cushing disease) — 70% of endogenous</li>
+                        <li>Adrenal adenoma, carcinoma, or ECT</li>
+                    </ul>
+                </div>
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem 2rem; margin-top:1rem;">
+                <div>
+                    <h4 style="margin:0 0 0.3rem;">Pheochromocytoma</h4>
+                    <ul style="margin:0; padding-left:1.2rem;">
+                        <li>Prevalence: ~0.1–0.6% in hypertensive patients</li>
+                        <li>Rule of 10s: 10% bilateral, 10% malignant, 10% extra-adrenal</li>
+                        <li>Associated with MEN2, VHL, NF1</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin:0 0 0.3rem;">Primary Aldosteronism</h4>
+                    <ul style="margin:0; padding-left:1.2rem;">
+                        <li>Prevalence: 5–15% of hypertensive patients</li>
+                        <li>Bilateral adrenal hyperplasia (60%)</li>
+                        <li>Adrenal adenoma (Conn syndrome) — 35%</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- ═══ 4. PATHOPHYSIOLOGY ═══ -->
+        <h2>Pathophysiology</h2>
+        <div class="card">
+            <p><strong>Adrenal insufficiency</strong> results from inadequate cortisol production. In primary disease, the adrenal
+            cortex is destroyed (autoimmune, infectious, infiltrative, haemorrhagic). Both cortisol and aldosterone are deficient.
+            In secondary disease, ACTH is deficient (pituitary disease), so cortisol is low but aldosterone remains intact (RAAS
+            preserved).</p>
+            <p><strong>Cushing syndrome</strong> is chronic glucocorticoid excess. In endogenous disease, it may be ACTH-dependent
+            (pituitary adenoma, ectopic ACTH) or ACTH-independent (adrenal adenoma, carcinoma). The metabolic consequences include
+            central obesity, insulin resistance, hypertension, osteoporosis, and immune suppression.</p>
+            <p><strong>Pheochromocytoma</strong> is a catecholamine-producing tumour of the adrenal medulla. The paroxysmal release
+            of epinephrine and norepinephrine causes episodic hypertension, headache, palpitations, and diaphoresis. The
+            pathophysiology explains the classic triad and the diagnostic challenges.</p>
+            <p><strong>Primary aldosteronism</strong> — autonomous aldosterone secretion suppresses renin. The resulting sodium
+            retention expands volume, suppresses renin, and causes hypertension with hypokalaemia (though many are normokalaemic).</p>
+        </div>
+
+        <!-- ═══ 5. CLINICAL PRESENTATION ═══ -->
+        <h2>Clinical Presentation</h2>
+        <div class="card">
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.5rem;">
+                <div>
+                    <h4 style="margin:0 0 0.3rem;">Adrenal Insufficiency</h4>
+                    <ul style="margin:0; padding-left:1.2rem;">
+                        <li><strong>Symptoms:</strong> fatigue, weakness, anorexia, weight loss, nausea, postural dizziness</li>
+                        <li><strong>Signs:</strong> hyperpigmentation (primary), hypotension, vitiligo (autoimmune)</li>
+                        <li><strong>Lab:</strong> hyponatremia, hyperkalemia, hypoglycemia, eosinophilia</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin:0 0 0.3rem;">Cushing Syndrome</h4>
+                    <ul style="margin:0; padding-left:1.2rem;">
+                        <li><strong>Symptoms:</strong> weight gain, facial rounding, easy bruising, depression, proximal myopathy</li>
+                        <li><strong>Signs:</strong> moon facies, buffalo hump, striae, hypertension, glucose intolerance</li>
+                        <li><strong>Lab:</strong> hyperglycemia, hypokalemia, elevated cortisol</li>
+                    </ul>
+                </div>
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; margin-top:1.5rem;">
+                <div>
+                    <h4 style="margin:0 0 0.3rem;">Pheochromocytoma</h4>
+                    <ul style="margin:0; padding-left:1.2rem;">
+                        <li><strong>Triad:</strong> episodic headache, palpitations, diaphoresis</li>
+                        <li>Paroxysmal or sustained hypertension</li>
+                        <li>Anxiety, tremor, pallor, chest pain</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin:0 0 0.3rem;">Primary Aldosteronism</h4>
+                    <ul style="margin:0; padding-left:1.2rem;">
+                        <li>Hypertension (often resistant)</li>
+                        <li>Hypokalemia (in 20–50%)</li>
+                        <li>Muscle cramps, weakness, polyuria, polydipsia</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- ═══ 6. CLINICAL REASONING ═══ -->
+        <div class="clinical-reasoning-box">
+            <h4 style="margin:0 0 0.4rem;">Clinical Reasoning: Why do patients present this way?</h4>
+            <p><strong>Why hyperpigmentation in primary adrenal insufficiency?</strong> Loss of cortisol removes negative feedback
+            on the pituitary, leading to elevated ACTH and other POMC-derived peptides, including MSH (melanocyte-stimulating hormone),
+            which binds to melanocortin-1 receptors on melanocytes.</p>
+            <p><strong>Why hypotension and hyperkalemia?</strong> Aldosterone deficiency causes renal sodium loss, volume contraction,
+            and impaired potassium excretion. The RAAS is activated but cannot compensate.</p>
+            <p><strong>Why the "moon face" and "buffalo hump" in Cushing?</strong> Glucocorticoids promote truncal fat deposition,
+            protein catabolism (leading to muscle wasting and thin extremities), and collagen breakdown (causing striae and easy bruising).</p>
+            <p><strong>Why the paroxysms in pheochromocytoma?</strong> Catecholamine release is episodic, often triggered by
+            stress, exercise, posture changes, or medications. The tumour's secretory pattern explains the intermittent nature.</p>
+            <p style="margin-bottom:0;"><strong>Diagnostic trap:</strong> Do not assume all hypertension with hypokalemia is
+            primary aldosteronism — consider Cushing, Liddle syndrome, and diuretic use.</p>
+        </div>
+
+        <!-- ═══ 7. DIFFERENTIAL DIAGNOSIS ═══ -->
+        <h2>Differential Diagnosis</h2>
+        <div class="card">
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr><th>Condition</th><th>Distinguishing Features</th><th>Key Tests</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Primary Adrenal Insufficiency</strong></td>
+                            <td>Hyperpigmentation, autoimmune associations, low cortisol, high ACTH</td>
+                            <td>Short Synacthen test, ACTH, renin/aldosterone</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Secondary Adrenal Insufficiency</strong></td>
+                            <td>No hyperpigmentation, normal aldosterone, low ACTH, history of pituitary disease</td>
+                            <td>ACTH, insulin tolerance test, MRI pituitary</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Cushing Syndrome</strong></td>
+                            <td>Cushingoid habitus, easy bruising, striae, proximal myopathy</td>
+                            <td>Overnight dexamethasone, 24h UFC, midnight salivary cortisol</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Pheochromocytoma</strong></td>
+                            <td>Paroxysmal hypertension, headache, palpitations, diaphoresis</td>
+                            <td>Plasma/urine metanephrines, MIBG, CT/MRI</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Primary Aldosteronism</strong></td>
+                            <td>Resistant hypertension, hypokalemia (in some), low renin, high aldosterone</td>
+                            <td>ARR (aldosterone:renin ratio), saline suppression, adrenal venous sampling</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Adrenal Incidentaloma</strong></td>
+                            <td>Asymptomatic, found on imaging, most are benign non-functioning adenomas</td>
+                            <td>Hormonal workup (cortisol, aldosterone, metanephrines), imaging follow-up</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- ═══ 8. DIAGNOSTIC APPROACH ═══ -->
+        <h2>Diagnostic Approach</h2>
+        <div class="card">
+            <h4 style="margin-top:0;">History &amp; Physical Examination</h4>
+            <p>Always start with a thorough history — ask about weight changes, fatigue, dizziness, pigmentation, menstrual history,
+            and medication use (especially steroids). Examine for hyperpigmentation, striae, bruising, blood pressure (supine and
+            standing), and signs of virilisation.</p>
+
+            <h4>Laboratory Investigations</h4>
+            <ul>
+                <li><strong>Adrenal insufficiency:</strong> morning cortisol, ACTH, electrolytes, glucose. Confirm with
+                Short Synacthen Test (250 µg cosyntropin) — cortisol rise &lt; 550 nmol/L at 30–60 min is diagnostic.</li>
+                <li><strong>Cushing syndrome:</strong> 1 mg overnight dexamethasone suppression test; if abnormal, proceed to
+                24h urinary free cortisol and late-night salivary cortisol. Imaging (pituitary MRI or adrenal CT) to localise.</li>
+                <li><strong>Pheochromocytoma:</strong> plasma-free metanephrines (or 24h urine fractionated metanephrines). If
+                elevated, CT/MRI for localisation, then functional imaging (MIBG, PET) if needed.</li>
+                <li><strong>Primary aldosteronism:</strong> plasma aldosterone concentration (PAC) to plasma renin activity (PRA)
+                ratio (ARR). If ARR ≥ 30 (with PAC &gt; 15 ng/dL), proceed to confirmatory testing (saline infusion, captopril,
+                or fludrocortisone suppression).</li>
+            </ul>
+
+            <div class="highlight-box">
+                <strong>Clinical pearl:</strong> In primary adrenal insufficiency, the Short Synacthen test is the gold standard.
+                Do not rely on random cortisol — it can be falsely normal in mild cases.
+            </div>
+
+            <h4>Imaging</h4>
+            <ul>
+                <li><strong>Adrenal CT</strong> — size, morphology, attenuation (Hounsfield units), contrast washout.</li>
+                <li><strong>Pituitary MRI</strong> — for Cushing disease or secondary adrenal insufficiency.</li>
+                <li><strong>MIBG / PET</strong> — for pheochromocytoma localisation and metastatic workup.</li>
+                <li><strong>Adrenal venous sampling</strong> — lateralisation in primary aldosteronism.</li>
+            </ul>
+        </div>
+
+        <!-- ═══ 9. SEVERITY & RISK STRATIFICATION ═══ -->
+        <h2>Severity Assessment and Risk Stratification</h2>
+        <div class="card">
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.5rem;">
+                <div>
+                    <h4 style="margin:0 0 0.3rem;">Adrenal Insufficiency</h4>
+                    <ul style="margin:0; padding-left:1.2rem;">
+                        <li>Mild: symptoms with stress; preserved basal cortisol</li>
+                        <li>Moderate: overt symptoms, basal cortisol low, impaired response to Synacthen</li>
+                        <li>Severe: adrenal crisis — hypotension, shock, electrolyte derangements</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin:0 0 0.3rem;">Cushing Syndrome</h4>
+                    <ul style="margin:0; padding-left:1.2rem;">
+                        <li>Mild: subtle features, UFC slightly elevated</li>
+                        <li>Moderate: classic Cushingoid features, UFC &gt; 2× ULN</li>
+                        <li>Severe: florid features with complications (hypertension, diabetes, osteoporosis)</li>
+                    </ul>
+                </div>
+            </div>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:1.5rem; margin-top:1rem;">
+                <div>
+                    <h4 style="margin:0 0 0.3rem;">Pheochromocytoma</h4>
+                    <ul style="margin:0; padding-left:1.2rem;">
+                        <li>Size &gt; 5 cm → higher risk of malignancy</li>
+                        <li>Metanephrine levels &gt; 3× ULN → high probability</li>
+                        <li>Genetic syndromes (MEN2, VHL, NF1) → screening</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="margin:0 0 0.3rem;">Primary Aldosteronism</h4>
+                    <ul style="margin:0; padding-left:1.2rem;">
+                        <li>Resistant hypertension (≥ 3 agents)</li>
+                        <li>Hypokalemia (spontaneous or diuretic-induced)</li>
+                        <li>Adrenal nodule on CT</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- ═══ 10. MANAGEMENT ═══ -->
+        <h2>Management Approach</h2>
+        <div class="card">
+            <h4 style="margin-top:0;">Adrenal Insufficiency</h4>
+            <ul>
+                <li><strong>Hydrocortisone</strong> 15–25 mg/day in divided doses (e.g., 10 mg AM, 5 mg noon, 5 mg evening) or
+                prednisolone 3–5 mg/day. <em>Do not forget stress-dose steroids during illness, surgery, or trauma.</em></li>
+                <li><strong>Fludrocortisone</strong> 0.05–0.2 mg/day for mineralocorticoid replacement (in primary disease only).</li>
+                <li>Patient education: sick-day rules, MedicAlert bracelet, emergency hydrocortisone kit.</li>
+            </ul>
+
+            <h4>Cushing Syndrome</h4>
+            <ul>
+                <li><strong>Surgery</strong> — transsphenoidal resection for pituitary adenoma; adrenalectomy for adrenal tumours.</li>
+                <li><strong>Medical therapy</strong> — ketoconazole, metyrapone, osilodrostat (for cortisol synthesis inhibition).</li>
+                <li><strong>Radiotherapy</strong> — for residual or recurrent pituitary tumours.</li>
+                <li>Manage comorbidities: hypertension (spironolactone, ACEi), diabetes (insulin, metformin), osteoporosis
+                (bisphosphonates, calcium, vitamin D).</li>
+            </ul>
+
+            <h4>Pheochromocytoma</h4>
+            <ul>
+                <li><strong>Preoperative α-blockade</strong> — phenoxybenzamine or doxazosin (start 7–14 days pre-op).</li>
+                <li>Add β-blocker <em>only after</em> α-blockade (to avoid unopposed α stimulation).</li>
+                <li><strong>Surgical resection</strong> — laparoscopic for most, open for large or invasive tumours.</li>
+                <li>Lifelong follow-up for recurrence or metastasis.</li>
+            </ul>
+
+            <h4>Primary Aldosteronism</h4>
+            <ul>
+                <li><strong>Unilateral adenoma</strong> → laparoscopic adrenalectomy.</li>
+                <li><strong>Bilateral hyperplasia</strong> → mineralocorticoid receptor antagonist (spironolactone or eplerenone).</li>
+                <li>Add other antihypertensives as needed (CCB, ACEi, ARB).</li>
+                <li>Monitor potassium and renal function.</li>
+            </ul>
+        </div>
+
+        <!-- ═══ 11. ENDOCRINE EMERGENCIES ═══ -->
+        <div class="card card-emergency">
+            <h2 style="margin-top:0; border-bottom:none; padding-bottom:0; color:#991b1b;">Endocrine Emergencies</h2>
+            <h4 style="color:#991b1b;">Adrenal Crisis</h4>
+            <p><strong>Presentation:</strong> Shock, hypotension, fever, nausea, vomiting, confusion, hyponatremia, hyperkalemia,
+            hypoglycemia. Often precipitated by infection, surgery, trauma, or sudden withdrawal of steroids.</p>
+            <p><strong>Immediate management (ABCs):</strong></p>
+            <ul>
+                <li>IV hydrocortisone 100 mg bolus, followed by 100 mg every 6 hours (or 50 mg Q6H).</li>
+                <li>IV normal saline (0.9% NaCl) — rapid volume resuscitation (1–2 L over 1–2 hours).</li>
+                <li>Correct hypoglycemia (50% dextrose if < 3.9 mmol/L).</li>
+                <li>Identify and treat the precipitating cause (infection, MI, etc.).</li>
+                <li>Monitor electrolytes, glucose, and haemodynamics.</li>
+            </ul>
+            <p style="margin-bottom:0;"><strong>Remember:</strong> Do not delay steroids for diagnostic testing — treat first, investigate later.</p>
+        </div>
+
+        <!-- ═══ 12. COMPLICATIONS ═══ -->
+        <h2>Complications</h2>
+        <div class="card">
+            <ul>
+                <li><strong>Adrenal insufficiency:</strong> Adrenal crisis (life-threatening), chronic fatigue, myopathy, osteoporosis
+                (if over-replaced), adrenal crisis in pregnancy.</li>
+                <li><strong>Cushing syndrome:</strong> Cardiovascular disease (hypertension, MI, stroke), diabetes, osteoporosis,
+                fractures, infections, psychiatric disorders, avascular necrosis.</li>
+                <li><strong>Pheochromocytoma:</strong> Hypertensive crisis, stroke, MI, heart failure, pulmonary oedema, arrhythmias,
+                malignant transformation (10%).</li>
+                <li><strong>Primary aldosteronism:</strong> Hypertension, hypokalemic nephropathy, cardiovascular events,
+                renal dysfunction.</li>
+                <li><strong>Adrenal incidentaloma:</strong> Risk of malignancy (size-dependent), hormonal hypersecretion.</li>
+            </ul>
+        </div>
+
+        <!-- ═══ 13. PROGNOSIS ═══ -->
+        <h2>Prognosis</h2>
+        <div class="card">
+            <p>With appropriate replacement therapy, patients with adrenal insufficiency have a near-normal life expectancy,
+            though they remain at risk of adrenal crisis. Quality of life may be impaired if replacement is suboptimal.</p>
+            <p>Cushing syndrome prognosis depends on the cause and duration of hypercortisolism. Surgical cure rates are high
+            for pituitary adenomas (70–90%) and adrenal adenomas. Ectopic ACTH and adrenal carcinoma have a poorer prognosis.</p>
+            <p>Pheochromocytoma resection is curative in most cases; recurrence is seen in 10–15% (especially with genetic
+            syndromes). Regular surveillance is essential.</p>
+            <p>Primary aldosteronism: adrenalectomy or medical therapy effectively controls blood pressure and reduces
+            cardiovascular risk.</p>
+        </div>
+
+        <!-- ═══ 14. COMMON PITFALLS ═══ -->
+        <div class="card card-pitfall">
+            <h2 style="margin-top:0; border-bottom:none; padding-bottom:0; color:#92400e;">Common Pitfalls</h2>
+            <div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem;">
+                <div>
+                    <h4 style="color:#92400e; margin:0 0 0.2rem;">Diagnostic</h4>
+                    <ul style="margin:0; padding-left:1.2rem;">
+                        <li>Missing adrenal insufficiency in critically ill patients</li>
+                        <li>Assuming normal random cortisol excludes adrenal insufficiency</li>
+                        <li>Ordering imaging before biochemical confirmation of Cushing</li>
+                        <li>Failing to consider pheochromocytoma in atypical hypertension</li>
+                        <li>Misinterpreting ARR in patients on ACEi/ARBs</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="color:#92400e; margin:0 0 0.2rem;">Therapeutic</h4>
+                    <ul style="margin:0; padding-left:1.2rem;">
+                        <li>Under-dosing steroids in adrenal crisis</li>
+                        <li>Over-replacement of cortisol (causes Cushingoid features)</li>
+                        <li>Starting β-blocker without α-blockade in pheochromocytoma</li>
+                        <li>Missing sick-day steroid dose escalation</li>
+                        <li>Not screening for genetic syndromes in young patients</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- ═══ 15. CLINICAL PEARLS ═══ -->
+        <h2>Clinical Pearls</h2>
+        <div class="pearl-grid">
+            <div class="pearl-item">🔑 In primary adrenal insufficiency, <strong>hyperpigmentation</strong> is a key clinical clue. Look at palmar creases, buccal mucosa, and recent scars.</div>
+            <div class="pearl-item">🔑 The <strong>Short Synacthen Test</strong> is the gold standard for adrenal insufficiency. A post-ACTH cortisol < 550 nmol/L is diagnostic.</div>
+            <div class="pearl-item">🔑 In Cushing syndrome, <strong>late-night salivary cortisol</strong> is a sensitive screening test — cortisol should be low at night.</div>
+            <div class="pearl-item">🔑 <strong>Pheochromocytoma</strong> can present with normal blood pressure between paroxysms — do not be fooled.</div>
+            <div class="pearl-item">🔑 In primary aldosteronism, <strong>hypokalemia is not essential</strong> for diagnosis — many patients are normokalaemic.</div>
+            <div class="pearl-item">🔑 Always <strong>screen for hormonal hypersecretion</strong> in adrenal incidentalomas — 10–15% are functional.</div>
+            <div class="pearl-item">🔑 <strong>Stress-dose steroids</strong> are crucial during illness, surgery, or trauma in adrenal insufficiency patients.</div>
+            <div class="pearl-item">🔑 In adrenal crisis, <strong>hydrocortisone must be given before</strong> the laboratory results return — do not delay.</div>
+        </div>
+
+        <!-- ═══ 16. STEPWISE ALGORITHM ═══ -->
+        <h2>Stepwise Clinical Algorithm</h2>
+        <div class="card">
+            <p style="font-weight:500; color:var(--primary-dark);">Approach to Suspected Adrenal Disorder</p>
+            <div class="algorithm-steps">
+                <div class="algorithm-step">
+                    <div class="step-label">Step 1</div>
+                    <div class="step-title">Clinical Suspicion</div>
+                    <div class="step-desc">Fatigue, pigmentation, hypotension, Cushingoid, paroxysms, resistant HTN</div>
+                </div>
+                <div class="arrow-symbol">→</div>
+                <div class="algorithm-step">
+                    <div class="step-label">Step 2</div>
+                    <div class="step-title">Biochemical Screen</div>
+                    <div class="step-desc">Cortisol, ACTH, metanephrines, aldosterone/renin, UFC, dexamethasone</div>
+                </div>
+                <div class="arrow-symbol">→</div>
+                <div class="algorithm-step">
+                    <div class="step-label">Step 3</div>
+                    <div class="step-title">Confirmatory Testing</div>
+                    <div class="step-desc">Synacthen, saline suppression, MIBG, adrenal venous sampling</div>
+                </div>
+                <div class="arrow-symbol">→</div>
+                <div class="algorithm-step">
+                    <div class="step-label">Step 4</div>
+                    <div class="step-title">Imaging</div>
+                    <div class="step-desc">CT/MRI adrenal, pituitary, functional imaging as needed</div>
+                </div>
+                <div class="arrow-symbol">→</div>
+                <div class="algorithm-step">
+                    <div class="step-label">Step 5</div>
+                    <div class="step-title">Management</div>
+                    <div class="step-desc">Replacement, surgery, medical therapy, genetic counselling</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ═══ 17. TAKE-HOME MESSAGES ═══ -->
+        <div class="card card-soft">
+            <h2 style="margin-top:0; border-bottom:none; padding-bottom:0;">Take-Home Messages</h2>
+            <ul class="take-home-grid">
+                <li>Adrenal disorders are <strong>clinically rich</strong> — the history and examination guide the diagnosis.</li>
+                <li><strong>Primary adrenal insufficiency</strong> presents with hyperpigmentation, hypotension, hyponatremia, and hyperkalemia.</li>
+                <li><strong>Secondary adrenal insufficiency</strong> lacks hyperpigmentation and hyperkalemia — think of pituitary disease.</li>
+                <li><strong>Cushing syndrome</strong> requires biochemical confirmation before imaging — avoid unnecessary scans.</li>
+                <li><strong>Pheochromocytoma</strong> is a great mimic — always consider it in atypical hypertension.</li>
+                <li><strong>Primary aldosteronism</strong> is more common than we think — screen hypertensive patients with ARR.</li>
+                <li><strong>Adrenal incidentalomas</strong> are common — hormonal workup and size-based follow-up are essential.</li>
+                <li><strong>Adrenal crisis</strong> is an emergency — treat with IV hydrocortisone and fluids without delay.</li>
+                <li><strong>Patient education</strong> on sick-day rules and steroid dose adjustment saves lives.</li>
+                <li>Always <strong>think of the adrenal gland</strong> when the diagnosis is unclear — it is often the culprit.</li>
+            </ul>
+        </div>
+
+        <!-- ═══ 18. REFERENCES ═══ -->
+        <h2>References and Further Reading</h2>
+        <div class="card">
+            <ul class="references-list">
+                <li>Bornstein SR, et al. <em>Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline</em>. J Clin Endocrinol Metab. 2016;101(2):364–389.</li>
+                <li>Nieman LK, et al. <em>The Diagnosis of Cushing's Syndrome: An Endocrine Society Clinical Practice Guideline</em>. J Clin Endocrinol Metab. 2008;93(5):1526–1540.</li>
+                <li>Lenders JW, et al. <em>Pheochromocytoma and Paraganglioma: An Endocrine Society Clinical Practice Guideline</em>. J Clin Endocrinol Metab. 2014;99(6):1915–1942.</li>
+                <li>Funder JW, et al. <em>The Management of Primary Aldosteronism: Case Detection, Diagnosis, and Treatment</em>. J Clin Endocrinol Metab. 2016;101(5):1889–1916.</li>
+                <li>Arnaldi G, et al. <em>Diagnosis and Management of Adrenal Incidentalomas</em>. J Clin Endocrinol Metab. 2020;105(8).</li>
+                <li>Williams GH, Dluhy RG. <em>Disorders of the Adrenal Cortex</em>. In: Harrison's Principles of Internal Medicine, 21st ed.</li>
+                <li>Newell-Price J, et al. <em>Cushing's Syndrome</em>. Lancet. 2006;367(9522):1605–1617.</li>
+                <li>Young WF. <em>Adrenal Incidentaloma</em>. N Engl J Med. 2007;356(6):601–610.</li>
+            </ul>
+        </div>
+
+        <!-- ═══ FOOTER ═══ -->
+        <footer class="footer">
+            <p><strong>Dr. Hamid Fazal's Clinical Endocrinology &amp; Metabolic Medicine Series</strong></p>
+            <p style="font-size:0.85rem;">Understanding Hormonal and Metabolic Disorders Through Clinical Reasoning, Evidence, and Compassionate Care</p>
+            <p style="font-size:0.8rem; margin-top:0.6rem; opacity:0.6;">&copy; 2026 · Single-file HTML · GitHub Pages · Adrenal Disorders</p>
+        </footer>
+
+    </div>
+    <!-- end container -->
+</body>
+</html>
